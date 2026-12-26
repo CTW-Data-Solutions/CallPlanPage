@@ -14,7 +14,7 @@ lang_ref: changelog
 
 <div class="changelog-timeline">
 
-  <!-- ── VERSION 1.5 ─────────────────────────────────── -->
+  <!-- ── VERSION 0.6 ─────────────────────────────────── -->
   <div class="cl-version current">
     <div class="cl-version-marker">
       <span class="cl-dot"></span>
@@ -23,14 +23,97 @@ lang_ref: changelog
     <div class="cl-version-card">
       <div class="cl-version-header">
         <div>
-          <h2 class="cl-version-number">Version 1.5</h2>
-          <span class="cl-version-date">October 2026</span>
+          <h2 class="cl-version-number">Version 0.6</h2>
+          <span class="cl-version-date">22 December 2026</span>
         </div>
         <span class="cl-version-tag tag-major">Latest version</span>
+      </div>
+      <p class="cl-version-summary">Birthday calls and direct connections to Google Calendar and Outlook / Microsoft 365.</p>
+
+      <div class="cl-features-grid">
+        <div class="cl-feature new">
+          <span class="cl-feature-icon">🎂</span>
+          <div>
+            <strong>Birthday calls</strong>
+            <p>CallPlan plans a call on each birthday – choose the time and how early it shows up (1, 3, 7 or 14 days).</p>
+          </div>
+        </div>
+        <div class="cl-feature new">
+          <span class="cl-feature-icon">🗂️</span>
+          <div>
+            <strong>Choose your birthday calendars</strong>
+            <p>Pick which calendars birthdays come from: Apple’s Birthdays calendar, Google, Outlook or any other.</p>
+          </div>
+        </div>
+        <div class="cl-feature new">
+          <span class="cl-feature-icon">🔗</span>
+          <div>
+            <strong>Connect Google Calendar and Outlook</strong>
+            <p>Connect Google Calendar and Outlook / Microsoft 365 directly, including birthdays from your contacts.</p>
+          </div>
+        </div>
+        <div class="cl-feature improved">
+          <span class="cl-feature-icon">🧹</span>
+          <div>
+            <strong>No duplicates</strong>
+            <p>The same event or birthday from several calendars is only imported once.</p>
+          </div>
+        </div>
+        <div class="cl-feature improved">
+          <span class="cl-feature-icon">🎁</span>
+          <div>
+            <strong>Free of the free-plan limit</strong>
+            <p>Birthday calls don’t count towards the free plan’s limit.</p>
+          </div>
+        </div>
+        <div class="cl-feature improved">
+          <span class="cl-feature-icon">👤</span>
+          <div>
+            <strong>Better name detection</strong>
+            <p>Calendar events are read better (“Call Gerda” → Gerda).</p>
+          </div>
+        </div>
+        <div class="cl-feature fixed">
+          <span class="cl-feature-icon">🔧</span>
+          <div>
+            <strong>Recurring birthdays</strong>
+            <p>They were only imported in the first year.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── VERSION 0.5 ─────────────────────────────────── -->
+  <div class="cl-version">
+    <div class="cl-version-marker">
+      <span class="cl-dot"></span>
+    </div>
+    <div class="cl-version-card">
+      <div class="cl-version-header">
+        <div>
+          <h2 class="cl-version-number">Version 0.5</h2>
+          <span class="cl-version-date">15 December 2026</span>
+        </div>
+        <span class="cl-version-tag tag-major">Update</span>
       </div>
       <p class="cl-version-summary">Call straight from CarPlay, a Live Activity on your lock screen, Siri, automatic calendar import, and notes that land in your CRM by themselves.</p>
 
       <div class="cl-features-grid">
+        <div class="cl-feature new">
+          <span class="cl-feature-icon">✉️</span>
+          <div>
+            <strong>Call summary by email</strong>
+            <p>After every completed call or for every note, including time and talk time.</p>
+          </div>
+        </div>
+        <div class="cl-feature new">
+          <span class="cl-feature-icon">⏰</span>
+          <div>
+            <strong>Three new ringtones</strong>
+            <p>With preview. Alarms due within minutes now fire reliably.</p>
+          </div>
+        </div>
         <div class="cl-feature new">
           <span class="cl-feature-icon">🚗</span>
           <div>
@@ -216,7 +299,7 @@ lang_ref: changelog
     <div class="cl-version-card">
       <div class="cl-version-header">
         <div>
-          <h2 class="cl-version-number">Version 1.0</h2>
+          <h2 class="cl-version-number">Version 0.1</h2>
           <span class="cl-version-date">April 2026 – Initial Release</span>
         </div>
         <span class="cl-version-tag tag-launch">Launch</span>

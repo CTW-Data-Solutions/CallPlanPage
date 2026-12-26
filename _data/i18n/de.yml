@@ -2,25 +2,48 @@ lang:      de
 lang_name: Deutsch
 flag:      "🇩🇪"
 
+home_href: /
+
+top_nav:
+  - label: "CarPlay"
+    href:  /carplay/
+  - label: "Integrationen"
+    href:  /integrations/
+  - label: "Premium"
+    href:  /premium/
+
+footer_nav:
+  - label: "CarPlay"
+    href:  /carplay/
+  - label: "Integrationen"
+    href:  /integrations/
+  - label: "Premium"
+    href:  /premium/
+  - label: "Changelog"
+    href:  /changelog/
+  - label: "Hilfe"
+    href:  /support/
+
 nav:
-  - label: Home
+  - label: "📱 App herunterladen"
+    href:  "__app_store__"
+    external: true
+  - label: "🏠 Home"
     href:  /
   - label: "👤 Für wen?"
     href:  /use-cases/
-  - label: Anleitung
+  - label: "📖 Anleitung"
     href:  /howto/
-  - label: Feature-Umfrage
+  - label: "📊 Feature-Umfrage"
     href:  /survey/
-  - label: Premium
+  - label: "⭐ Premium"
     href:  /premium/
-  - label: Support
+  - label: "🆘 Support"
     href:  /support/
   - label: "🆕 Was ist neu"
     href:  /changelog/
   - label: "🔗 Integrationen"
-    href:  /crm/
-  - label: "🧪 Beta testen"
-    href:  /beta/
+    href:  /integrations/
 
 downloads:
   appstore: Im App Store

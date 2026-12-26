@@ -37,7 +37,7 @@ description: "CallPlan for CEOs and managers: maintain important relationships s
   <div class="persona-card">
     <div class="persona-card-icon">⏰</div>
     <div class="persona-card-title">Always the right moment</div>
-    <div class="persona-card-desc">Before a contract expires. Before an investor plans the next board meeting. Before a top talent gets a call from your competitor. CallPlan reminds you in time.</div>
+    <div class="persona-card-desc">Before a contract expires. Before an investor plans the next board meeting. Before top talent gets a call from your competitor. CallPlan reminds you in time.</div>
   </div>
   <div class="persona-card">
     <div class="persona-card-icon">🎙️</div>
@@ -98,7 +98,7 @@ description: "CallPlan for CEOs and managers: maintain important relationships s
 ---
 
 {% if site.app_store_url != "" %}
-<div class="cta-section">
+<div class="cta-section cta-section--subtle">
   <h2>Your network is your most valuable asset.</h2>
   <p>CallPlan keeps it warm – systematically, hands-free, discreetly.</p>
   <div class="hero-actions">

@@ -14,7 +14,7 @@ lang_ref: changelog
 
 <div class="changelog-timeline">
 
-  <!-- ── VERSION 1.5 ─────────────────────────────────── -->
+  <!-- ── VERSION 0.6 ─────────────────────────────────── -->
   <div class="cl-version current">
     <div class="cl-version-marker">
       <span class="cl-dot"></span>
@@ -23,14 +23,97 @@ lang_ref: changelog
     <div class="cl-version-card">
       <div class="cl-version-header">
         <div>
-          <h2 class="cl-version-number">Version 1.5</h2>
-          <span class="cl-version-date">Oktober 2026</span>
+          <h2 class="cl-version-number">Version 0.6</h2>
+          <span class="cl-version-date">22. Dezember 2026</span>
         </div>
         <span class="cl-version-tag tag-major">Aktuelle Version</span>
+      </div>
+      <p class="cl-version-summary">Geburtstags-Anrufe und direkte Anbindung von Google Kalender und Outlook / Microsoft 365.</p>
+
+      <div class="cl-features-grid">
+        <div class="cl-feature new">
+          <span class="cl-feature-icon">🎂</span>
+          <div>
+            <strong>Geburtstags-Anrufe</strong>
+            <p>CallPlan plant am Geburtstag einen Anruf ein – Uhrzeit und Vorlauf (1, 3, 7 oder 14 Tage) sind einstellbar.</p>
+          </div>
+        </div>
+        <div class="cl-feature new">
+          <span class="cl-feature-icon">🗂️</span>
+          <div>
+            <strong>Geburtstagskalender wählen</strong>
+            <p>Du bestimmst, aus welchen Kalendern Geburtstage kommen: Apple-Geburtstagskalender, Google, Outlook oder jeder andere.</p>
+          </div>
+        </div>
+        <div class="cl-feature new">
+          <span class="cl-feature-icon">🔗</span>
+          <div>
+            <strong>Google Kalender und Outlook direkt verbinden</strong>
+            <p>Google Kalender und Outlook / Microsoft 365 lassen sich direkt verbinden – inklusive Geburtstagen aus deinen Kontakten.</p>
+          </div>
+        </div>
+        <div class="cl-feature improved">
+          <span class="cl-feature-icon">🧹</span>
+          <div>
+            <strong>Keine doppelten Einträge</strong>
+            <p>Gleiche Termine und Geburtstage aus mehreren Kalendern werden nur einmal übernommen.</p>
+          </div>
+        </div>
+        <div class="cl-feature improved">
+          <span class="cl-feature-icon">🎁</span>
+          <div>
+            <strong>Zählen nicht zum Gratis-Limit</strong>
+            <p>Geburtstags-Anrufe zählen nicht zum Limit der Gratis-Version.</p>
+          </div>
+        </div>
+        <div class="cl-feature improved">
+          <span class="cl-feature-icon">👤</span>
+          <div>
+            <strong>Bessere Namenserkennung</strong>
+            <p>Kalendertermine werden besser erkannt („Gerda anrufen“ → Gerda).</p>
+          </div>
+        </div>
+        <div class="cl-feature fixed">
+          <span class="cl-feature-icon">🔧</span>
+          <div>
+            <strong>Wiederkehrende Geburtstage</strong>
+            <p>Sie wurden bisher nur im ersten Jahr übernommen.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── VERSION 0.5 ─────────────────────────────────── -->
+  <div class="cl-version">
+    <div class="cl-version-marker">
+      <span class="cl-dot"></span>
+    </div>
+    <div class="cl-version-card">
+      <div class="cl-version-header">
+        <div>
+          <h2 class="cl-version-number">Version 0.5</h2>
+          <span class="cl-version-date">15. Dezember 2026</span>
+        </div>
+        <span class="cl-version-tag tag-major">Update</span>
       </div>
       <p class="cl-version-summary">Anrufen direkt aus CarPlay, Live Activity auf dem Sperrbildschirm, Siri, automatischer Kalender-Import und Notizen, die von selbst im CRM landen.</p>
 
       <div class="cl-features-grid">
+        <div class="cl-feature new">
+          <span class="cl-feature-icon">✉️</span>
+          <div>
+            <strong>Gesprächszusammenfassung per E-Mail</strong>
+            <p>Nach jedem erledigten Call oder bei jeder Notiz, inklusive Zeitpunkt und Gesprächsdauer.</p>
+          </div>
+        </div>
+        <div class="cl-feature new">
+          <span class="cl-feature-icon">⏰</span>
+          <div>
+            <strong>Drei neue Klingeltöne</strong>
+            <p>Mit Vorschau. Alarme, die in wenigen Minuten fällig sind, lösen jetzt zuverlässig aus.</p>
+          </div>
+        </div>
         <div class="cl-feature new">
           <span class="cl-feature-icon">🚗</span>
           <div>
@@ -216,7 +299,7 @@ lang_ref: changelog
     <div class="cl-version-card">
       <div class="cl-version-header">
         <div>
-          <h2 class="cl-version-number">Version 1.0</h2>
+          <h2 class="cl-version-number">Version 0.1</h2>
           <span class="cl-version-date">April 2026 – Erstveröffentlichung</span>
         </div>
         <span class="cl-version-tag tag-launch">Launch</span>
